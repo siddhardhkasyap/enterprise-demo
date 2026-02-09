@@ -1,0 +1,9 @@
+{
+  "name": "enterprise-demo",
+  "version": "1.0.0",
+  "description": "Enterprise demo application",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
